@@ -1,0 +1,173 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #0f0f0f;
+  color: white;
+  font-family: "Poppins", sans-serif;
+
+}
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  background-color: #0f0f0f;
+
+}
+
+/* left side */
+.container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 100%;
+  background-image: url("/nejdidesign.jfif");
+  background-size: cover;
+  opacity: 0.7;
+}
+/*button starting*/
+.containertwo{
+  display: flex;
+  align-items: center; /* vertically centers button with image */
+  gap: 10px; 
+}
+.strtLearning{
+  font-size: 30px;
+  color:black;
+  background-color: yellow;
+  border-radius: 15px;
+font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+             "Liberation Mono", "Courier New", monospace;
+
+}
+/*image background*/
+
+
+/*input*/
+.input{
+  width:500px;
+  height:400px
+}
+.divinput{
+  
+  height: 100%; 
+}
+/*quizlet info*/
+.quizletInfo{
+    min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  background-color: #0f0f0f;
+}
+
+/*nav* practice*/
+.navigationPractice{
+  background-color: yellow;
+}
+
+/*btn start*/
+
+
+.btnstart{
+  height: 100px;
+  width: 200px;
+  border-radius: 15px;
+    font-size: 25px;
+  position: relative;
+  display:center
+
+}
+
+.btnquizlet{
+  height:70px;
+  border-radius: 15px;
+  font-size: 20px
+}
+/* right side */
+.container::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 200px;
+  height: 100%;
+
+  background-image: url("/nejdidesign.jfif");
+  background-size: cover;
+  background-position: right center;
+
+  opacity: 0.7;
+}
+
+/* keep content above background */
+.overlay {
+  position: relative;
+  z-index: 1;
+}
+.overlay {
+  max-width: 700px;
+}
+
+.title {
+  font-size: 48px;
+  color: gold;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 20px;
+  color: #ddd;
+  margin-bottom: 10px;
+}
+
+.text {
+  font-size: 16px;
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+.image {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  border: 2px solid gold;
+}
+ 
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #111;
+  border-bottom: 1px solid #333;
+}
+
+.logo {
+  color: gold;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.links a:hover {
+  color: gold;
+}
